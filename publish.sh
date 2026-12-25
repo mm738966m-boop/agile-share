@@ -7,5 +7,5 @@ python3 hozon.py
 git fetch -q && git reset -q --mixed origin/main
 git add -A; git commit -qm "${1:-更新}
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" || true
 git push -q && echo pushed
