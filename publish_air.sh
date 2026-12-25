@@ -8,7 +8,7 @@ git clone -q https://github.com/mm738966m-boop/agile-share.git "$TMP/r"
 cp build.mjs .key .key_teikei "$TMP/r/" && cp -R src "$TMP/r/"
 cd "$TMP/r"
 node build.mjs "$(cat .key)" >/dev/null
-git add -A -- . ':!build.mjs' ':!src' ':!.key' ':!.key_teikei'
+git add -A
 git commit -qm "${1:-更新}
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || { echo "変更なし"; exit 0; }
